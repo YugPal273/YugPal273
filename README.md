@@ -5,15 +5,15 @@ From lightweight *Shikai* helpers to full-release *Bankai* RAG pipelines—clean
 
 ---
 
-#### Currently Building
-- **[vinland](https://github.com/YugPal273/vinland)** — Sovereign local AI stack on CPU-only Ubuntu (`zanpakuto-gateway` in Rust/Axum + `llama.cpp` + `sqlite-vec`/`FTS5` hybrid RAG + multimodal vision handoff).
+#### Focus Areas
+- **Local AI & Inference:** `llama.cpp`, Rust (`axum`, `tokio`), hybrid `sqlite-vec` + `FTS5` RAG, multimodal vision handoff
+- **Systems & Infra:** Ubuntu Linux, `systemd`, Tailscale, self-hosted APIs & auth gateways
+- **Full-Stack & Embedded:** Python, JavaScript / TypeScript, ESP32 / Embedded
 
-#### Core Focus & Tech Stack
-- **Systems & AI:** Rust (`axum`, `tokio`, `reqwest`), `llama.cpp`, SQLite + `sqlite-vec` + `FTS5`, `fastembed`
-- **Full-Stack & Scripting:** Python, JavaScript / TypeScript
-- **Infra & Hardware:** Ubuntu Linux, `systemd`, Tailscale, ESP32 / Embedded
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=YugPal273&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YugPal273&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="150" alt="Top Languages" />
-</p>
+#### Core Stack
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Linux](https://img.shields.io/badge/Ubuntu_Linux-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
